@@ -1,0 +1,87 @@
+1. Valentino: Binnen hoeveel tijd moet de voorspelling gedaan worden?
+Antwoord: Stel de klant heeft nooit een lening genomen en is aan het aflossen, dan willen we na 3 of 6 maanden al zien wat de mogelijkheden zijn.
+↳ Valentino: Dus het gaat er niet om dat de bot direct voorspelt?
+Antwoord: Nee. Bij bestaande klanten kun je binnen 3 maanden voorspellen. Bij nieuwe klanten heb je nog geen data, dus daar moet je 3 of 6 maanden wachten.
+
+2. Valentino: Hoe vaak moet de bot nieuwe voorspellingen doen?
+Antwoord: Het is een interne tool voor medewerkers, dus "on demand" en spontaan. Als een klant al 3 maanden een wanbetaler is, willen we al een beeld hebben.
+↳ Valentino: Waarom 3 maanden wachten, waarom niet gelijk?
+Antwoord: Omdat we de data niet hebben bij nieuwe klanten. Bij oude klanten kan dat wel.
+
+3. Shaquille: Op basis waarvan moet de AI-bot voorspellen (criteria/kenmerken), bijvoorbeeld iemand die te laat betaalt?
+Antwoord: Het staat in de casus: daar zijn classificaties (kenmerken) aangegeven.
+↳ Shaquille: Dus volgens die volgorde?
+Antwoord: Ja.
+
+4. Shaquille: Welke situatie heeft de hoogste prioriteit om meteen in te grijpen: iemand die laat betaalt, of iemand met meer openstaande facturen?
+Antwoord: 1 maand wanbetaler is niet zo erg. Bij 2 maanden kunnen we een waarschuwing geven. Als hij bij de derde maand niet betaalt, dan weet je het wel.
+↳ Shaquille: Dus bij iemand die 5 van de 3 heeft betaald grijpt het meteen in?
+Antwoord: Ja.
+↳ Shaquille: En bij iemand die niet heeft betaald komt er een waarschuwing?
+Antwoord: Is het een bestaande of een nieuwe klant? Oké.
+Shaquille: Begrepen.
+
+5. Raksha: U zei dat we alvast data nodig hebben. Moet die van de afgelopen maanden zijn, of van iemand die vorige maand een lening nam?
+Antwoord: Al die data.
+↳ Raksha: Dus ook als hij vorig jaar een lening van 6 maanden had?
+Antwoord: In de praktijk heb je een kredietbureau met al die data van mensen die niet betalen. Voor deze opdracht krijg je de data van mij. Want als je een lening neemt, onderzoekt de bank dat alvast.
+
+6. Rashnie: Moeten medewerkers feedback kunnen geven als een voorspelling onjuist blijkt?
+Antwoord: Ja. Er komen opties zoals zeker, onzeker of onjuist, afhankelijk van de rating, zodat de chatbot verbeterd kan worden.
+↳ Valentino: Dus we gaan het constant trainen?
+Antwoord: Ja. De medewerker ziet niet dat het gebruikt wordt om te trainen, want het is trainingsdata.
+
+7. Rashnie: Hoe vaak moet de AI-bot nieuwe voorspellingen genereren?
+Antwoord: Meer on demand: je vraagt iets en dan krijg je al die data.
+↳ Shaquille: Stel we zijn midden in de maand, dan werkt hij gewoon met wat hij al heeft?
+Antwoord: Ja, maar nu moet jij vragen. Het moet sowieso een melding geven, want hoe ga je dingen simuleren, ga je wachten? Normaal werkt het zo, maar voor de demo moet je on demand vragen.
+
+8. Manish: Hoe vaak moet het recente data al trainen?
+Antwoord: Je krijgt data van mij, maar om echt te testen moet je die leningen zelf aanmaken.
+↳ Manish: En hoe vaak moet het opnieuw getraind worden, of is het een achtergrondproces?
+Antwoord: Misschien kun je eerst trainen op de data en later finetunen.
+
+9. Valentino: Gaan we variatie hebben in die data?
+(Raksha verduidelijkt: hoge of kleine, lange of korte termijnen.)
+Antwoord: Sowieso. Bij de bank heb je altijd 2 classificaties: low-risk en high-risk klanten. Bij low-risk let je niet zo streng, bij high-risk (miljoenen lenen) moet je goed opletten.
+
+10. Raksha: Hoe wilt u de interface en navigatie: een lijst, per klant (naam invoeren en resultaat krijgen), of een pop-up bij een high-risk of low-risk klant?
+Antwoord: Alles.
+
+11. Raksha: Een klant moet morgen 10.000 betalen, een andere overmorgen 20.000. Welke is belangrijker?
+Antwoord: Wie meer heeft geleend is high-risk. Bij persoonlijke of schoolleningen is het niet zo erg, bij een hypotheek wel, want als die niet betaalt heb je een probleem.
+
+12. Veroushka: Wat als het risico 50% is?
+Antwoord: Dan kijk je naar de factoren, bijvoorbeeld de openstaande facturen. Idem als de risico's schommelen tussen 40 en 60: je gaat sowieso patronen zien bij bepaalde klanten.
+
+13. Raksha: Als uit ons onderzoek blijkt dat meerdere mensen in december hun betaling missen, mogen we dat meenemen in de voorspelling?
+Antwoord: Sowieso.
+↳ Shaquille: Maak je het zo niet biased?
+Antwoord: Nee.
+↳ Valentino: Dus iedereen die in december moet betalen wordt onder één lijn gestreept?
+Raksha: Ze krijgen dan een hogere kans als label.
+Antwoord: Ja, het wordt gewoon als een factor gezien. Maar het hangt af van de data.
+↳ Raksha: En als er een vliegtuigcrash is of een andere bank beroofd is?
+Antwoord: Dat zijn externe factoren.
+
+14. Veroushka: Wat als een klant altijd op tijd betaalt, maar aangeeft dat er pas volgende week gestort kan worden?
+Antwoord: Ze moeten altijd betalen, maakt niet uit in welke situatie. Dus hij wordt wel op een lijst geplaatst?
+↳ Veroushka: Op een review-lijst?
+Antwoord: Ja. Een lening is een contract: je moet elke maand een bedrag X betalen. Het is contractueel, al is het een smoes, je moet betalen.
+
+15. Raksha: In de casus staat dat we de klant niet zomaar moeten bellen. Een klant met laag inkomen heeft de afgelopen 6 maanden te laat betaald, maar belt nu dat zijn salaris verdrievoudigd is. Moeten we dat meenemen, zodat we hem volgende maand niet hoeven te bellen?
+Antwoord: Dat is meer een externe factor. De lening of aflossing blijft hetzelfde. Het enige dat verandert is dat hij eerder kan aflossen als hij meer verdient (vervroegd aflossen), maar dan heb je wel meer rente.
+
+16. Veroushka: Belangenverstrengeling: een medewerker heeft een case die een vriend, familielid of buur betreft.
+Antwoord: Dat is meer een policy-issue, niet iets technisch. De bot moet een unbiased issue zijn.
+
+17. Raksha: Mogen wij de medewerker verplichten de redenen te lezen? Hoe voorkomen we dat hij het blind volgt? We geven ook 3 topredenen. Mogen we in de interface een signaal blokkeren?
+Antwoord: Wel eigenlijk. De medewerker is de accountmanager, maar de manager erboven (de hoofdmanager) moet het goedkeuren. Het proces gaat dus door 2 fases.
+↳ Raksha: Maar de hoofdmanager ziet wel een patroon als medewerkers steeds "ja, ja, ja" doen.
+Antwoord: Klopt, dat is weer een policy-issue.
+
+18. Valentino: In welke taal moet de data zijn?
+Antwoord: Als het kan Nederlands, afhankelijk van de LLM. Het moet dus Nederlands zijn, maar als de technische haalbaarheid het niet toelaat, mag het Engels.
+
+19. Veroushka: Zijn er gevallen waarbij de case rechtstreeks naar de hoofdmanager gaat, dus dat de caseworker escaleert?
+Antwoord: Ja.
